@@ -8,13 +8,16 @@
     "build": "remotion render TutorialVideo out/video.mp4"
   },
   "dependencies": {
-    "@remotion/bundler": "^4.0.541",
-    "@remotion/cli": "^4.0.541",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "remotion": "^4.0.541",
-    "typescript": "^5.9.3"
+    "@remotion/bundler": "^4.0.547",
+    "@remotion/cli": "^4.0.547",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "typescript": "^7.0.2"
+  },
+  "allowScripts": {
+    "esbuild": true
   }
 }
