@@ -20,5 +20,8 @@
   "devDependencies": {
     "@slidev/cli": "^53.2.1",
     "@slidev/theme-default": "latest"
+  },
+  "overrides": {
+    "dompurify": "^3.5.0"
   }
 }
