@@ -22,6 +22,7 @@
     "@slidev/theme-default": "latest"
   },
   "overrides": {
+    "dompurify": "^3.5.0",
     "image-size": "^2.4.0"
   }
 }
